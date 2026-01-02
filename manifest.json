@@ -1,7 +1,7 @@
 {
-  "name": "InstantRest",
+  "name": "ReducedUpgradeSpace",
   "version_number": "0.2.0",
-  "website_url": "https://github.com/logsquaredn/valheim-instant-rest",
-  "description": "A Valheim mod that causes the player to instantly obtain rested bonus",
+  "website_url": "https://github.com/logsquaredn/valheim-upgrade-space",
+  "description": "A Valheim mod that reduces the space required for all crafting station upgrades",
   "dependencies": []
 }

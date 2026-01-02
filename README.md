@@ -1,9 +1,9 @@
-# Valheim Instant Rest
+# Valheim Reduced Upgrade Space
 
-A Valheim mod that causes the player to instantly obtain rested bonus
+A Valheim mod that reduces the space required for all crafting station upgrades
 
 ## current features
-1. Instant rest
+1. Reduce the space required for all crafting station upgrades
 
 ## prereq
 
@@ -30,7 +30,7 @@ make build
 
 ## install
 
-Copy `bin/Debug/net46/InstantRest.dll` to your Valheim BepInEx plugins folder
+Copy `bin/Debug/net46/ReducedUpgradeSpace.dll` to your Valheim BepInEx plugins folder
 
 ## Thunderstore package
 
